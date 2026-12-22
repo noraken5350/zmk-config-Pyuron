@@ -129,10 +129,10 @@
         default_layer {
             display-name = "Base";
             bindings = <
-&lt_to_layer_0 5 Q  &kp W                  &kp E      &kp R         &kp T                       &kp Y                   &kp U                       &lt 5 I                 &kp O                       &kp P
-&mt LEFT_SHIFT A    &kp S                  &kp D      &kp F         &kp G                       &kp H                   &kp J                       &kp K                   &kp L                       &kp MINUS
-&mt LEFT_SHIFT Z    &kp X                  &kp C      &kp V         &kp B                       &kp LEFT_WIN            &lt_to_layer_0 1 SEMICOLON  &kp N                   &kp M                       &kp COMMA
-&kp DOT             &mt RIGHT_SHIFT SLASH  &kp LCTRL  &kp LEFT_ALT  &lt_to_layer_0 1 BACKSPACE  &lt_to_layer_0 2 ENTER  &lt_to_layer_0 3 BACKSPACE  &lt_to_layer_0 2 SPACE  &lt_to_layer_0 6 PAGE_DOWN  &mt RIGHT_CONTROL PG_UP
+&lt_to_layer_0 5 Q  &kp W                  &kp E      &kp R         &kp T                   &kp Y                   &kp U                       &lt 5 I                 &kp O                       &kp P
+&mt LEFT_SHIFT A    &kp S                  &kp D      &kp F         &kp G                   &kp H                   &kp J                       &kp K                   &kp L                       &kp MINUS
+&mt LEFT_SHIFT Z    &kp X                  &kp C      &kp V         &kp B                   &kp LEFT_WIN            &lt_to_layer_0 1 SEMICOLON  &kp N                   &kp M                       &kp COMMA
+&kp DOT             &mt RIGHT_SHIFT SLASH  &kp LCTRL  &kp LEFT_ALT  &lt_to_layer_0 1 SPACE  &lt_to_layer_0 2 ENTER  &lt_to_layer_0 2 BACKSPACE  &lt_to_layer_0 3 ENTER  &lt_to_layer_0 6 PAGE_DOWN  &mt RIGHT_CONTROL PG_UP
             >;
         };
 
